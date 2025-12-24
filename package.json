@@ -1,9 +1,26 @@
 {
 	"name": "bun-plugin-svgr",
 	"version": "0.1.0",
+	"description": "Import SVG files as React/Preact components in Bun",
 	"type": "module",
 	"main": "index.ts",
 	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Hyperseeker/bun-plugin-svgr.git"
+	},
+	"keywords": [
+		"bun",
+		"bun-plugin",
+		"svgr",
+		"svg",
+		"react",
+		"preact",
+		"jsx"
+	],
+	"files": [
+		"index.ts"
+	],
 	"dependencies": {
 		"@svgr/core": "^8.0.0",
 		"@svgr/plugin-jsx": "^8.0.0"
